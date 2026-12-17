@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <title>Grit — Daily Study &amp; Habit Log</title>
+  <desc>An animated sage and gold banner for Grit, a local-first study timer and habit log.</desc>
+  <defs>
+    <linearGradient id="background" x1="30" y1="20" x2="1170" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17251D"/>
+      <stop offset="1" stop-color="#26372B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="118" y1="99" x2="482" y2="267" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C7D5B6"/>
+      <stop offset="1" stop-color="#829675"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="848" y1="92" x2="1048" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0CF82"/>
+      <stop offset="1" stop-color="#D1A752"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(219 0 0 171 963 160)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#829675" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#829675" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#DDE8D3" fill-opacity=".12"/>
+    </pattern>
+    <style>
+      .float { animation: float 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .float-late { animation-delay: -2.5s; }
+      .pulse { animation: pulse 3.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .draw { stroke-dasharray: 440; stroke-dashoffset: 440; animation: draw 5s ease-in-out infinite alternate; }
+      .orbit { animation: orbit 18s linear infinite; transform-origin: 965px 178px; }
+      @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+      @keyframes pulse { 0%, 100% { opacity: .48; transform: scale(.94); } 50% { opacity: 1; transform: scale(1.05); } }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes orbit { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#dots)"/>
+  <ellipse cx="963" cy="178" rx="250" ry="190" fill="url(#glow)"/>
+
+  <g class="float">
+    <path d="M92 105C92 88.431 105.431 75 122 75H153C169.569 75 183 88.431 183 105V136C183 152.569 169.569 166 153 166H122C105.431 166 92 152.569 92 136V105Z" fill="#829675" fill-opacity=".19" stroke="#C7D5B6" stroke-opacity=".22"/>
+    <path d="M111 121L132 141L165 101" stroke="#DDE8D3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="92" y="221" fill="#F3F4EC" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Grit</text>
+  <text x="96" y="260" fill="#C7D5B6" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="2">DAILY STUDY &amp; HABIT LOG</text>
+  <text x="96" y="301" fill="#D1D8CD" fill-opacity=".78" font-family="Arial, Helvetica, sans-serif" font-size="17">Focus gently. Build consistency. Keep your data yours.</text>
+
+  <g class="float float-late">
+    <circle cx="965" cy="178" r="116" stroke="#DDE8D3" stroke-opacity=".12" stroke-width="1"/>
+    <circle cx="965" cy="178" r="92" stroke="#DDE8D3" stroke-opacity=".18" stroke-width="2" stroke-dasharray="3 9"/>
+    <circle cx="965" cy="178" r="68" stroke="#DDE8D3" stroke-opacity=".22" stroke-width="10"/>
+    <circle cx="965" cy="178" r="68" stroke="url(#gold)" stroke-width="10" stroke-linecap="round" stroke-dasharray="310 427" transform="rotate(-90 965 178)"/>
+    <text x="965" y="176" text-anchor="middle" fill="#F3F4EC" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700">25:00</text>
+    <text x="965" y="202" text-anchor="middle" fill="#C7D5B6" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2">ONE THING AT A TIME</text>
+  </g>
+
+  <g class="orbit">
+    <circle cx="965" cy="62" r="5" fill="#F0CF82"/>
+    <circle cx="965" cy="294" r="4" fill="#C7D5B6"/>
+  </g>
+
+  <g class="pulse">
+    <rect x="1083" y="94" width="54" height="54" rx="16" fill="#829675" fill-opacity=".25" stroke="#C7D5B6" stroke-opacity=".28"/>
+    <path d="M1098 122L1107 131L1123 111" stroke="#DDE8D3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g class="pulse float-late">
+    <rect x="1083" y="207" width="54" height="54" rx="16" fill="#D1A752" fill-opacity=".16" stroke="#F0CF82" stroke-opacity=".25"/>
+    <path d="M1098 240L1108 229L1116 234L1124 220" stroke="#F0CF82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <path class="draw" d="M746 275C773 275 778 242 803 242C829 242 827 270 850 270C873 270 878 214 904 214" stroke="url(#accent)" stroke-opacity=".76" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="746" cy="275" r="4" fill="#C7D5B6"/>
+  <circle cx="904" cy="214" r="4" fill="#F0CF82"/>
+</svg>
