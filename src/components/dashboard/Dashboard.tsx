@@ -3,6 +3,7 @@ import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis } f
 import { useApp } from '../../store/AppContext'
 import { dayKey, formatDuration } from '../../utils/time'
 import type { Page } from '../layout/AppShell'
+import { Analytics } from "@vercel/analytics/next"
 import { Button, Card, Eyebrow, PageHeading } from '../ui/Primitives'
 
 const shortDays = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']

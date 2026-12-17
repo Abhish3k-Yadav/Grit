@@ -1,5 +1,6 @@
 import { lazy, Suspense, useMemo, useState } from 'react'
 import { AppShell, type Page } from './components/layout/AppShell'
+import { Analytics } from "@vercel/analytics/next"
 import { useApp } from './store/AppContext'
 import { dayKey, formatDuration } from './utils/time'
 
